@@ -1,0 +1,15 @@
+{
+    "version": "0.0.4",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/bkneis/lazyaws/releases/download/v0.0.4/lazyaws_0.0.4_windows_amd64.zip",
+            "bin": [
+                "lazyaws.exe"
+            ],
+            "hash": "29261199a7ab09a6ff9147fc7b2f4f2f7712c72f8920825df94eb25d8b03574c"
+        }
+    },
+    "homepage": "https://github.com/bkneis/lazyaws",
+    "license": "MIT",
+    "description": "Terminal UI for browsing AWS resources"
+}
