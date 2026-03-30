@@ -1,12 +1,12 @@
 {
-    "version": "0.0.4",
+    "version": "0.0.5",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/bkneis/lazyaws/releases/download/v0.0.4/lazyaws_0.0.4_windows_amd64.zip",
+            "url": "https://github.com/bkneis/lazyaws/releases/download/v0.0.5/lazyaws_0.0.5_windows_amd64.zip",
             "bin": [
                 "lazyaws.exe"
             ],
-            "hash": "29261199a7ab09a6ff9147fc7b2f4f2f7712c72f8920825df94eb25d8b03574c"
+            "hash": "a42c7548066d831ed1b3032064f83aa9e43d5fd6b4c4b43cf4329d33340ddc6b"
         }
     },
     "homepage": "https://github.com/bkneis/lazyaws",
